@@ -1,6 +1,6 @@
 {
   "name": "Gestão Comercial Pro",
-  "short_name": "Commercial Pro",
+  "short_name": "Comercial Pro",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,7 @@
   "theme_color": "#0b1220",
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "logo.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
